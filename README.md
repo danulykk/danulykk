@@ -25,6 +25,7 @@
 ---
 
 ### Connect
+- **LinkedIn:** [linkedin.com/in/danylo-datsenko-75b3a2455](https://www.linkedin.com/in/danylo-datsenko-75b3a2455)
 - **Email:** `datsenko.danylo.it@gmail.com`
 - **Telegram:** [@jushi7](https://t.me/jushi7)
 - **Location:** Kyiv / Boryspil, Ukraine (Open to Remote / Hybrid)
