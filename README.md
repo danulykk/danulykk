@@ -6,7 +6,7 @@
 
 ### About & Education
 - **M.Sc. in Cybersecurity (Specialty 125)** — National University "Kyiv Aviation Institute" (KAI), *2026 – Present*
-- **B.Sc. in Cybersecurity (Specialty 125)** — National University "Kyiv Aviation Institute" (KAI), *Graduated 2026 (Unified State Qualification Exam / ЄДКІ: 329)*
+- **B.Sc. in Cyber Security — Information Security Management (Specialty 125)** — National University "Kyiv Aviation Institute" (KAI), *2022 – 2026 (USQE / ЄДКІ: 329 — Top 9% nationwide, 91.65th percentile)*
 - **Bachelor of Laws (LL.B., 2nd Higher Education, 3rd Year)** — Kyiv University of Intellectual Property and Law, *In Progress*
 - **Google Professional AI Certification** — Google & EdEra, *Completed Nov 2026*
 
