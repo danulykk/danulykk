@@ -13,9 +13,9 @@
 ---
 
 ### Technical Focus
-- **Security & Compliance:** Network Security · OPSEC · Overlay Networks (Tor, I2P) · Public Wi-Fi Vulnerabilities · Memory Protection Concepts (DEP, ASLR, RCE analysis) · Corporate & IP Legal Analysis
-- **Systems & Troubleshooting:** Dedicated Server Administration · Log Analysis & Conflict Debugging · Linux / Windows · TCP/IP · DNS · HTTP/HTTPS · PC Hardware & BIOS/UEFI Diagnostics
-- **Scripting, Apps & AI:** JavaScript (Google Apps Script) · Kotlin & Jetpack Compose · PowerShell · Google AI Studio · Agentic IDEs & MCP Integrations
+- **Security, PKI & GRC:** ISO/IEC 27001:2023 · NIST CSF 2.0 · Open FAIR · GDPR & EU AI Act · Windows Security & Auditing (ACL, EFS, Event Viewer, Autoruns) · Applied Crypto & PKI (Python + Windows CNG, OpenSSL, X.509 v3, Root CA) · OPSEC, Tor/I2P & DEP/ASLR
+- **Systems & Troubleshooting:** Dedicated Server Administration · Log Analysis & Conflict Debugging · Windows / Linux · TCP/IP · DNS · DHCP · VPN · PC Hardware & BIOS/UEFI Diagnostics
+- **Scripting, Apps & AI:** Python 3 · PowerShell · JavaScript (Google Apps Script) · Kotlin & Jetpack Compose · Google AI Studio · Agentic IDEs & MCP Integrations
 
 ---
 
